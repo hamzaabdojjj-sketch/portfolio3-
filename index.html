@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html-root">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title">Abdelrahman Hamza | Full-Stack Developer</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+        }
+    </script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Cairo) -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-[#0b0f19] text-gray-100 dark:bg-[#0b0f19] dark:text-gray-100 selection:bg-cyan-500 selection:text-black transition-colors duration-300" id="body-style">
+
+    <!-- Header / Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-[#0b0f19]/80 dark:bg-[#0b0f19]/80 backdrop-blur-md border-b border-gray-800 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="text-2xl font-black text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">
+                Abdelrahman Hamza.
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-300">
+                <a href="#about" class="hover:text-cyan-400 transition" data-ar="عني" data-en="About">عني</a>
+                <a href="#skills" class="hover:text-cyan-400 transition" data-ar="المهارات والتقنيات" data-en="Skills">المهارات والتقنيات</a>
+                <a href="#why-me" class="hover:text-cyan-400 transition" data-ar="لماذا تتعامل معي؟" data-en="Why Me?">لماذا تتعامل معي؟</a>
+                <a href="#contact" class="hover:text-cyan-400 transition" data-ar="تواصل معي" data-en="Contact">تواصل معي</a>
+            </nav>
+            <div class="flex items-center gap-3">
+                <!-- Language Toggle Button -->
+                <button onclick="toggleLanguage()" id="lang-btn" class="bg-gray-800 hover:bg-gray-700 text-cyan-400 border border-gray-700 px-3 py-2 rounded-xl text-xs font-bold transition">
+                    English
+                </button>
+                <!-- Dark/Light Mode Toggle Button -->
+                <button onclick="toggleDarkMode()" id="theme-btn" class="bg-gray-800 hover:bg-gray-700 text-yellow-400 border border-gray-700 p-2.5 rounded-xl transition">
+                    <i class="fas fa-sun" id="theme-icon"></i>
+                </button>
+                <a href="https://wa.me/2001099697609" target="_blank" class="hidden sm:inline-flex items-center bg-gradient-to-r from-cyan-500 to-blue-600 text-black font-bold px-4 py-2 rounded-xl shadow-lg shadow-cyan-500/20 hover:scale-105 transition">
+                    <i class="fab fa-whatsapp ml-2"></i> <span data-ar="اطلب خدمتك الآن" data-en="Order Now">اطلب خدمتك الآن</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="about" class="pt-32 pb-20 md:pt-44 md:pb-32 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="inline-block bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 px-4 py-1.5 rounded-full text-sm font-semibold" data-ar="مرحباً بك، أنا أبدأ الأفكار أحولها لواقع برمجي" data-en="Welcome, I turn ideas into code reality">
+                    مرحباً بك، أنا أبدأ الأفكار أحولها لواقع برمجي
+                </span>
+                <h1 class="text-4xl md:text-6xl font-black leading-tight">
+                    <span data-ar="أنا" data-en="I'm">أنا</span> <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500">Abdelrahman Hamza</span>
+                    <br><span data-ar="مطور أنظمة Full-Stack شامل" data-en="Full-Stack Systems Developer">مطور أنظمة Full-Stack شامل</span>
+                </h1>
+                <p class="text-gray-400 text-lg leading-relaxed" data-ar="أمتلك رؤية هندسية متكاملة لبناء وتطوير المواقع وتطبيقات الويب من الصفر وحتى الإطلاق. أجمع بين قوة الواجهات الخلفية ودقة الواجهات الأمامية لأقدم لك منتجاً رقمياً استثنائياً." data-en="I possess a comprehensive architectural vision for building websites and web apps from scratch to deployment. I combine backend power with frontend precision to deliver an exceptional digital product.">
+                    أمتلك رؤية هندسية متكاملة لبناء وتطوير المواقع وتطبيقات الويب من الصفر وحتى الإطلاق. أجمع بين قوة الواجهات الخلفية ودقة الواجهات الأمامية لأقدم لك منتجاً رقمياً استثنائياً.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#contact" class="bg-cyan-500 text-black font-bold px-8 py-4 rounded-xl hover:bg-cyan-400 transition shadow-lg shadow-cyan-500/25" data-ar="ابدأ مشروعك معي" data-en="Start Your Project">
+                        ابدأ مشروعك معي
+                    </a>
+                    <a href="#skills" class="bg-gray-800 text-white font-bold px-8 py-4 rounded-xl hover:bg-gray-700 transition border border-gray-700" data-ar="استكشف مهاراتي" data-en="Explore Skills">
+                        استكشف مهاراتي
+                    </a>
+                </div>
+            </div>
+            <div class="relative flex justify-center">
+                <div class="w-72 h-72 md:w-96 md:h-96 bg-gradient-to-tr from-cyan-500 to-blue-600 rounded-3xl absolute blur-3xl opacity-20 -z-10"></div>
+                <div class="w-full max-w-md bg-gray-900 border border-gray-800 p-8 rounded-3xl shadow-2xl relative">
+                    <div class="flex items-center gap-3 mb-6 border-b border-gray-800 pb-4">
+                        <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                        <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                        <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                        <span class="text-xs text-gray-500 font-mono mr-auto">abdelrahman-hamza.js</span>
+                    </div>
+                    <pre class="text-xs md:text-sm font-mono text-cyan-300 leading-relaxed overflow-x-auto">
+<code>const developer = {
+  name: "Abdelrahman Hamza",
+  role: "Full-Stack Developer",
+  status: "Ready for Challenges",
+  core: ["Frontend", "Backend", "Database"],
+  passion: "Writing Clean & Scalable Code"
+};</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-900/50 border-y border-gray-800 px-6 transition-colors duration-300">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-black mb-4" data-ar="الترسانة التقنية واللغات" data-en="Tech Stack & Languages">الترسانة التقنية واللغات</h2>
+                <p class="text-gray-400" data-ar="لأني أؤمن أن المطور الشامل يجب أن يمتلك كل الأدوات، هذه هي قائمة التقنيات واللغات التي أتقنها وأوظفها لبناء أقوى المشاريع:" data-en="Because I believe a full-stack developer must have all tools, here is the list of technologies I master to build robust projects:">لأني أؤمن أن المطور الشامل يجب أن يمتلك كل الأدوات، هذه هي قائمة التقنيات واللغات التي أتقنها وأوظفها لبناء أقوى المشاريع:</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Frontend -->
+                <div class="bg-gray-900 border border-gray-800 p-8 rounded-3xl hover:border-cyan-500/50 transition">
+                    <div class="w-14 h-14 bg-cyan-500/10 text-cyan-400 rounded-2xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4" data-ar="Frontend (الواجهات الأمامية)" data-en="Frontend">Frontend (الواجهات الأمامية)</h3>
+                    <p class="text-gray-400 text-sm mb-6" data-ar="بناء واجهات تفاعلية، سريعة، ومتجاوبة مع كافة الأجهزة بتجربة مستخدم مذهلة." data-en="Building interactive, fast, and responsive user interfaces with amazing UX.">بناء واجهات تفاعلية، سريعة، ومتجاوبة مع كافة الأجهزة بتجربة مستخدم مذهلة.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-gray-800 text-cyan-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">HTML5</span>
+                        <span class="bg-gray-800 text-cyan-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">CSS3 / SCSS</span>
+                        <span class="bg-gray-800 text-cyan-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">JavaScript (ES6+)</span>
+                        <span class="bg-gray-800 text-cyan-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">TypeScript</span>
+                        <span class="bg-gray-800 text-cyan-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">React.js</span>
+                        <span class="bg-gray-800 text-cyan-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">Next.js</span>
+                        <span class="bg-gray-800 text-cyan-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">Tailwind CSS</span>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="bg-gray-900 border border-gray-800 p-8 rounded-3xl hover:border-cyan-500/50 transition">
+                    <div class="w-14 h-14 bg-blue-500/10 text-blue-400 rounded-2xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4" data-ar="Backend (الخوادم والمنطق)" data-en="Backend">Backend (الخوادم والمنطق)</h3>
+                    <p class="text-gray-400 text-sm mb-6" data-ar="تطوير أنظمة خلفية قوية، آمنة، وقادرة على معالجة العمليات المعقدة بكفاءة عالية." data-en="Developing robust, secure backend systems capable of processing complex operations.">تطوير أنظمة خلفية قوية، آمنة، وقادرة على معالجة العمليات المعقدة بكفاءة عالية.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-gray-800 text-blue-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">Node.js</span>
+                        <span class="bg-gray-800 text-blue-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">Express.js</span>
+                        <span class="bg-gray-800 text-blue-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">PHP / Laravel</span>
+                        <span class="bg-gray-800 text-blue-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">Python / Flask</span>
+                        <span class="bg-gray-800 text-blue-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">RESTful APIs</span>
+                        <span class="bg-gray-800 text-blue-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">GraphQL</span>
+                    </div>
+                </div>
+
+                <!-- Databases & DevOps -->
+                <div class="bg-gray-900 border border-gray-800 p-8 rounded-3xl hover:border-cyan-500/50 transition">
+                    <div class="w-14 h-14 bg-purple-500/10 text-purple-400 rounded-2xl flex items-center justify-center text-2xl mb-6">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4" data-ar="Databases & Tools (قواعد البيانات والأدوات)" data-en="Databases & Tools">Databases & Tools (قواعد البيانات والأدوات)</h3>
+                    <p class="text-gray-400 text-sm mb-6" data-ar="إدارة قواعد البيانات بحرية تامة وتوظيف أدوات التحكم في الإصدارات والنشر السحابي." data-en="Managing databases freely and utilizing version control and cloud deployment tools.">إدارة قواعد البيانات بحرية تامة وتوظيف أدوات التحكم في الإصدارات والنشر السحابي.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-gray-800 text-purple-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">MongoDB</span>
+                        <span class="bg-gray-800 text-purple-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">MySQL / SQL</span>
+                        <span class="bg-gray-800 text-purple-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">PostgreSQL</span>
+                        <span class="bg-gray-800 text-purple-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">Git & GitHub</span>
+                        <span class="bg-gray-800 text-purple-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">Docker</span>
+                        <span class="bg-gray-800 text-purple-300 text-xs px-3 py-1.5 rounded-lg border border-gray-700">Postman</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Me Section -->
+    <section id="why-me" class="py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-black mb-4" data-ar="لماذا تتعامل معي؟ (المصداقية والاحترافية)" data-en="Why Choose Me?">لماذا تتعامل معي؟ (المصداقية والاحترافية)</h2>
+                <p class="text-gray-400" data-ar="العمل معي لا يقتصر على كتابة كود وخبرة تقنية فحسب، بل يمتد لضمان راحة بالك ونجاح مشروعك بمعايير صارمة:" data-en="Working with me goes beyond writing code to ensure your peace of mind and project success:">العمل معي لا يقتصر على كتابة كود وخبرة تقنية فحسب، بل يمتد لضمان راحة بالك ونجاح مشروعك بمعايير صارمة:</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-gray-900/80 border border-gray-800 p-6 rounded-2xl">
+                    <div class="text-cyan-400 text-3xl mb-4"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="text-lg font-bold mb-2" data-ar="أمان وثقة تامة" data-en="Complete Security">أمان وثقة تامة</h3>
+                    <p class="text-gray-400 text-sm" data-ar="ألتزم التزاماً كاملاً بتسليم المشروع في المواعيد المحددة وبأعلى معايير الأمان البرمجية لحماية بياناتك." data-en="Committed to delivering projects on time with highest security standards.">ألتزم التزاماً كاملاً بتسليم المشروع في المواعيد المحددة وبأعلى معايير الأمان البرمجية لحماية بياناتك.</p>
+                </div>
+                <div class="bg-gray-900/80 border border-gray-800 p-6 rounded-2xl">
+                    <div class="text-cyan-400 text-3xl mb-4"><i class="fas fa-headset"></i></div>
+                    <h3 class="text-lg font-bold mb-2" data-ar="دعم ومتابعة مستمرة" data-en="Continuous Support">دعم ومتابعة مستمرة</h3>
+                    <p class="text-gray-400 text-sm" data-ar="لا ينتهي عملي بتسليم الكود؛ بل أقدم دعماً فنياً ومتابعة لضمان استقرار النظام وعمله بكفاءة." data-en="Providing technical support and follow-up after code delivery.">لا ينتهي عملي بتسليم الكود؛ بل أقدم دعماً فنياً ومتابعة لضمان استقرار النظام وعمله بكفاءة.</p>
+                </div>
+                <div class="bg-gray-900/80 border border-gray-800 p-6 rounded-2xl">
+                    <div class="text-cyan-400 text-3xl mb-4"><i class="fas fa-code-branch"></i></div>
+                    <h3 class="text-lg font-bold mb-2" data-ar="كود نظيف وقابل للتطوير" data-en="Clean & Scalable Code">كود نظيف وقابل للتطوير</h3>
+                    <p class="text-gray-400 text-sm" data-ar="أكتب كوداً منظماً (Clean Code) يسهل تعديله وتطويره مستقبلاً دون تعقيد أو بطء في الأداء." data-en="Writing clean code easy to modify and scale in the future.">أكتب كوداً منظماً (Clean Code) يسهل تعديله وتطويره مستقبلاً دون تعقيد أو بطء في الأداء.</p>
+                </div>
+                <div class="bg-gray-900/80 border border-gray-800 p-6 rounded-2xl">
+                    <div class="text-cyan-400 text-3xl mb-4"><i class="fas fa-handshake"></i></div>
+                    <h3 class="text-lg font-bold mb-2" data-ar="شفافية ومصداقية مطلقة" data-en="Absolute Transparency">شفافية ومصداقية مطلقة</h3>
+                    <p class="text-gray-400 text-sm" data-ar="تواصل مباشر وواضح، نقاش تفصيلي لفكرتك لضمان تنفيذها بالشكل الذي يدور في ذهنك تماماً." data-en="Direct communication and detailed discussion of your idea.">تواصل مباشر وواضح، نقاش تفصيلي لفكرتك لضمان تنفيذها بالشكل الذي يدور في ذهنك تماماً.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / WhatsApp Section -->
+    <section id="contact" class="py-20 bg-gradient-to-b from-gray-900 to-[#0b0f19] border-t border-gray-800 px-6 text-center transition-colors duration-300">
+        <div class="max-w-3xl mx-auto space-y-6">
+            <h2 class="text-3xl md:text-5xl font-black" data-ar="جاهز لتحويل فكرتك إلى حقيقة؟" data-en="Ready to turn your idea into reality?">جاهز لتحويل فكرتك إلى حقيقة؟</h2>
+            <p class="text-gray-400 text-lg" data-ar="لا تبحث بعيداً، كل ما تحتاجه لبناء مشروعك التقني متوفر هنا. تواصل معي مباشرة عبر الواتساب ولنبدأ العمل فوراً." data-en="Contact me directly via WhatsApp and let's start immediately.">
+                لا تبحث بعيداً، كل ما تحتاجه لبناء مشروعك التقني متوفر هنا. تواصل معي مباشرة عبر الواتساب ولنبدأ العمل فوراً.
+            </p>
+            <div class="pt-4">
+                <a href="https://wa.me/2001099697609" target="_blank" class="inline-flex items-center gap-3 bg-emerald-500 hover:bg-emerald-400 text-black font-extrabold text-xl px-10 py-5 rounded-2xl shadow-xl shadow-emerald-500/20 transition transform hover:-translate-y-1">
+                    <i class="fab fa-whatsapp text-3xl"></i>
+                    <span data-ar="تواصل معي واتساب: 01099697609" data-en="WhatsApp: 01099697609">تواصل معي واتساب: 01099697609</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 border-t border-gray-800 text-center text-gray-500 text-sm transition-colors duration-300">
+        <p data-ar="جميع الحقوق محفوظة © 2026 - Abdelrahman Hamza (مطور أنظمة شامل)" data-en="All rights reserved © 2026 - Abdelrahman Hamza (Full-Stack Developer)">جميع الحقوق محفوظة © 2026 - Abdelrahman Hamza (مطور أنظمة شامل)</p>
+    </footer>
+
+    <!-- JavaScript for Language & Theme Toggle -->
+    <script>
+        let currentLang = 'ar';
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'ar' ? 'en' : 'ar';
+            const htmlRoot = document.getElementById('html-root');
+            const langBtn = document.getElementById('lang-btn');
+            
+            if (currentLang === 'en') {
+                htmlRoot.setAttribute('dir', 'ltr');
+                htmlRoot.setAttribute('lang', 'en');
+                langBtn.innerText = 'عربي';
+            } else {
+                htmlRoot.setAttribute('dir', 'rtl');
+                htmlRoot.setAttribute('lang', 'ar');
+                langBtn.innerText = 'English';
+            }
+
+            document.querySelectorAll('[data-ar]').forEach(el => {
+                el.innerText = el.getAttribute(`data-${currentLang}`);
+            });
+        }
+
+        function toggleDarkMode() {
+            const body = document.getElementById('body-style');
+            const themeIcon = document.getElementById('theme-icon');
+            
+            if (body.classList.contains('bg-[#0b0f19]')) {
+                // Switch to Light Mode
+                body.classList.remove('bg-[#0b0f19]', 'text-gray-100');
+                body.classList.add('bg-gray-100', 'text-gray-900');
+                themeIcon.classList.remove('fa-sun');
+                themeIcon.classList.add('fa-moon');
+            } else {
+                // Switch to Dark Mode
+                body.classList.remove('bg-gray-100', 'text-gray-900');
+                body.classList.add('bg-[#0b0f19]', 'text-gray-100');
+                themeIcon.classList.remove('fa-moon');
+                themeIcon.classList.add('fa-sun');
+            }
+        }
+    </script>
+</body>
+</html>
